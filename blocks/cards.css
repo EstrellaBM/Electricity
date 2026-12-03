@@ -133,3 +133,48 @@
     margin: 0 auto;
   }
 }
+.card {
+  position: relative;
+}
+
+.card_delete_button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgb(1, 59, 252);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease-in-out;
+  z-index: 10;
+  backdrop-filter: blur(4px);
+}
+
+.card_delete_button:hover {
+  background: #ff4d6d;
+  color: #ffffff;
+  border-color: #ff4d6d;
+  transform: scale(1.1);
+  box-shadow: 0 0 10px rgba(255, 77, 109, 0.6);
+}
+
+.card_button--liked {
+  background-color: #8a2be2;
+  color: #ffffff;
+  border-color: #a855f7;
+  box-shadow: 0 0 8px rgba(168, 85, 247, 0.5);
+}
+.card_button--disliked {
+  background-color: #d946ef;
+  color: #ffffff;
+  border-color: #f0abfc;
+  box-shadow: 0 0 8px rgba(240, 171, 252, 0.45);
+}

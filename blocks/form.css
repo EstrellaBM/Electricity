@@ -2,3 +2,31 @@
   display: flex;
   flex-direction: column;
 }
+.form_label {
+  display: block;
+  margin-top: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #f3e8ff;
+}
+
+.form_hint {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  color: #d8b4fe;
+  opacity: 0.9;
+}
+
+.form_error {
+  display: block;
+  min-height: 16px;
+  margin-top: 3px;
+  font-size: 12px;
+  color: #ff6b8b;
+}
+
+.form_input--invalid {
+  border-color: #ff4d6d !important;
+  box-shadow: 0 0 8px rgba(255, 77, 109, 0.45) !important;
+}
